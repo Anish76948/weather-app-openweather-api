@@ -1,0 +1,15 @@
+﻿$ python -m unittest test_weather_app.py -v
+test_cache_avoids_duplicate_requests (test_weather_app.TestWeatherApp.test_cache_avoids_duplicate_requests) ... ok
+test_error_handling_404_401_and_network_exception (test_weather_app.TestWeatherApp.test_error_handling_404_401_and_network_exception) ... ok
+test_five_cities_cli_and_forecast_formatting (test_weather_app.TestWeatherApp.test_five_cities_cli_and_forecast_formatting) ... ok
+test_get_api_key_rejects_placeholder_and_reads_env_file (test_weather_app.TestWeatherApp.test_get_api_key_rejects_placeholder_and_reads_env_file) ... ok
+test_missing_nested_fields_do_not_crash (test_weather_app.TestWeatherApp.test_missing_nested_fields_do_not_crash) ... ok
+System.Management.Automation.RemoteException
+----------------------------------------------------------------------
+Ran 5 tests in 0.008s
+System.Management.Automation.RemoteException
+OK
+
+$ python weather_app.py
+Missing OPENWEATHER_KEY. Copy .env.example to .env and add your OpenWeatherMap API key.
+
