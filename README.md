@@ -54,3 +54,7 @@ Runs full automated unit tests using mocked API responses (covers 5 cities, 404/
 ```bash
 python -m unittest test_weather_app.py -v
 ```
+
+## Sample Run
+
+See [sample_run.txt](sample_run.txt) and [screenshots/sample_run.png](screenshots/sample_run.png) for a live API session querying five cities (`London`, `Tokyo`, `Mumbai`, `New York`, `Paris`), handling an unknown city (`404`), and returning a cached lookup.

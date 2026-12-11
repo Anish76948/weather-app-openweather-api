@@ -1,0 +1,102 @@
+$ python weather_app.py
+=== Live OpenWeather App (Metric Units) ===
+City (blank to quit): London
+
+=== Weather for London, GB ===
+Condition:   Clear sky
+Temperature: 5.6 °C (feels like 3.5 °C)
+Humidity:    73%
+Wind Speed:  2.57 m/s
+
+5-Day Forecast:
+Date         Temp (°C)  Description
+------------------------------------------
+2026-12-11         4.9  Scattered clouds
+2026-12-12         7.6  Overcast clouds
+2026-12-13         7.9  Overcast clouds
+2026-12-14        11.2  Broken clouds
+2026-12-15        13.3  Overcast clouds
+City (blank to quit): Tokyo
+
+=== Weather for Tokyo, JP ===
+Condition:   Overcast clouds
+Temperature: 10.8 °C (feels like 10.2 °C)
+Humidity:    90%
+Wind Speed:  2.12 m/s
+
+5-Day Forecast:
+Date         Temp (°C)  Description
+------------------------------------------
+2026-12-11        10.9  Overcast clouds
+2026-12-12        11.7  Overcast clouds
+2026-12-13        10.0  Light rain
+2026-12-14         7.6  Light rain
+2026-12-15         6.0  Light rain
+City (blank to quit): Mumbai
+
+=== Weather for Mumbai, IN ===
+Condition:   Haze
+Temperature: 27.0 °C (feels like 28.8 °C)
+Humidity:    69%
+Wind Speed:  3.09 m/s
+
+5-Day Forecast:
+Date         Temp (°C)  Description
+------------------------------------------
+2026-12-11        26.9  Clear sky
+2026-12-12        27.1  Clear sky
+2026-12-13        26.7  Clear sky
+2026-12-14        26.4  Clear sky
+2026-12-15        26.6  Few clouds
+City (blank to quit): New York
+
+=== Weather for New York, US ===
+Condition:   Overcast clouds
+Temperature: 8.2 °C (feels like 5.5 °C)
+Humidity:    66%
+Wind Speed:  4.63 m/s
+
+5-Day Forecast:
+Date         Temp (°C)  Description
+------------------------------------------
+2026-12-11         8.8  Overcast clouds
+2026-12-12         6.0  Clear sky
+2026-12-13         1.8  Scattered clouds
+2026-12-14        11.5  Overcast clouds
+2026-12-15        16.7  Overcast clouds
+City (blank to quit): Paris
+
+=== Weather for Paris, FR ===
+Condition:   Overcast clouds
+Temperature: 7.5 °C (feels like 6.3 °C)
+Humidity:    91%
+Wind Speed:  2.06 m/s
+
+5-Day Forecast:
+Date         Temp (°C)  Description
+------------------------------------------
+2026-12-11         7.5  Overcast clouds
+2026-12-12         5.5  Overcast clouds
+2026-12-13        10.8  Overcast clouds
+2026-12-14        10.6  Overcast clouds
+2026-12-15        10.6  Light rain
+City (blank to quit): AtlantisXyz
+City not found: 'AtlantisXyz'.
+City (blank to quit): London
+
+=== Weather for London, GB [cached] ===
+Condition:   Clear sky
+Temperature: 5.6 °C (feels like 3.5 °C)
+Humidity:    73%
+Wind Speed:  2.57 m/s
+
+5-Day Forecast:
+Date         Temp (°C)  Description
+------------------------------------------
+2026-12-11         4.9  Scattered clouds
+2026-12-12         7.6  Overcast clouds
+2026-12-13         7.9  Overcast clouds
+2026-12-14        11.2  Broken clouds
+2026-12-15        13.3  Overcast clouds
+City (blank to quit): 
+Goodbye!
